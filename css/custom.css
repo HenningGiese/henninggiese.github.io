@@ -44,3 +44,10 @@
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
+
+/* Make the About section use the full content width on desktop */
+@media (min-width: 1200px) {
+  #about > .container {
+    max-width: 1140px !important;
+  }
+}
