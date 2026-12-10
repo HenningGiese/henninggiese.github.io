@@ -40,9 +40,20 @@
   margin-bottom: 0.35rem !important;
 }
 
+/* Keep profile icons compact and on one line */
 #profile .network-icon {
   margin-top: 0 !important;
   padding-top: 0 !important;
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+#profile .network-icon li {
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
 /* Make the About section use the full content width on desktop */
